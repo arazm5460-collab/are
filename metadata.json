@@ -1,0 +1,6 @@
+{
+  "name": "ARE",
+  "description": "Playful gamified skill-learning universe starring ARE, a mischievous streetwear green snake. Learn. Play. Evolve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
